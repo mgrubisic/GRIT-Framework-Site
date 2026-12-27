@@ -1,0 +1,6 @@
+{% extends "!layout.html" %}
+{# The theme does not print page metadata such as the search description. #}
+{% block extrahead %}
+  {{ super() }}
+  {{ metatags }}
+{% endblock %}
