@@ -33,3 +33,9 @@ html_theme_options = {
         {"title": "OpenSeesPy docs", "url": "https://opensees.grit.hr", "external": True},
     ],
 }
+html_context = {
+    "site_description": (
+        "GRIT Framework: a Python framework for the analysis of structures under multiple "
+        "natural hazards, with damage carried from one event to the next."
+    ),
+}

@@ -1,9 +1,3 @@
----
-myst:
-  html_meta:
-    description: "GRIT Framework: a Python framework for the analysis of structures under multiple natural hazards, with damage carried from one event to the next."
----
-
 # GRIT Framework
 
 **A Python framework for the analysis of structures under multiple natural hazards, one after another or together.**
