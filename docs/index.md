@@ -24,6 +24,8 @@ Prof. **Marin Grubišić**, MEng, PhD
 E: [marin.grubisic@grit.hr](mailto:marin.grubisic@grit.hr)\
 W: [maringrubisic.com](https://maringrubisic.com)\
 L: [linkedin.com/in/mgrubisic](https://www.linkedin.com/in/mgrubisic/)
+
+Latest updates: **December 27, 2026.**
 :::
 
 **A Python framework for the analysis of structures under multiple natural hazards, one after another or together.**
@@ -126,6 +128,7 @@ These rules guide the development. Current progress is shown in the [roadmap](ro
 
 ```{toctree}
 :hidden:
+:caption: Contents
 
 Home <self>
 architecture

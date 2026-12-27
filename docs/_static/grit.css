@@ -4,7 +4,61 @@
   --sy-f-text: "Inter", var(--sy-f-sys), sans-serif;
   --sy-f-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
-html.dark .sy-head img { filter: invert(1); }
+
+/* Header: non-link maintainer subtitle next to "GRIT Framework", as on opensees.grit.hr */
+.sy-head-brand-group {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.grit-head-subtitle {
+  margin-left: 0.75rem;
+  padding-left: 0.75rem;
+  border-left: 1px solid var(--sy-c-divider);
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--sy-c-heading);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 640px) {
+  .grit-head-subtitle {
+    margin-left: 0.5rem;
+    padding-left: 0.5rem;
+    font-size: 0.8rem;
+  }
+}
+
+/* GRIT sign in the header and footer: takes the text colour, so it suits light and dark mode */
+.grit-head-subtitle::before,
+.sy-foot-copyright > p:first-child::before {
+  content: "";
+  display: inline-block;
+  width: 1.15em;
+  height: 1.0em;
+  margin-right: 0.5em;
+  vertical-align: -0.12em;
+  background-color: currentColor;
+  -webkit-mask: url("grit/grit-mark.png") center / contain no-repeat;
+  mask: url("grit/grit-mark.png") center / contain no-repeat;
+}
+
+/* Narrow windows: no room for the header link beside the subtitle */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .sy-head-links { display: none; }
+  .sy-head-extra { margin-left: auto; }
+}
+
+/* Footer: larger, bold "GRIT Engineering - Marin Grubišić" */
+.sy-foot-copyright > p:first-child {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--sy-c-heading);
+  margin-bottom: 0.2rem;
+}
 
 /* Large GRIT Engineering logo on the front page, as on opensees.grit.hr */
 article.yue img.grit-logo { max-width: 100%; height: auto; margin: 0; }

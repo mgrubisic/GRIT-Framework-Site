@@ -23,14 +23,7 @@ html_show_sourcelink = False
 html_theme_options = {
     "accent_color": "indigo",
     "color_mode": "light",
-    "light_logo": "_static/grit/grit-mark.png",
-    "dark_logo": "_static/grit/grit-mark.png",
     "nav_links": [
-        {"title": "Home", "url": "index"},
-        {"title": "Architecture", "url": "architecture"},
-        {"title": "Modules", "url": "modules/index"},
-        {"title": "Roadmap", "url": "roadmap"},
-        {"title": "Publications", "url": "publications"},
         {"title": "OpenSeesPy docs", "url": "https://opensees.grit.hr", "external": True},
     ],
 }
