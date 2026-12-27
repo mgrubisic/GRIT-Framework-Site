@@ -17,6 +17,11 @@ html.dark article.yue a:has(> img.light-only) { display: none; }
 }
 @media (max-width: 640px) { article.yue img.grit-logo { width: 240px !important; } }
 
+/* Box titles: same size as on opensees.grit.hr */
+article.yue .admonition p.admonition-title { font-size: 1rem; font-weight: 700; line-height: 1.55; padding: 7px 20px; }
+article.yue .admonition:before { width: 24px; height: 24px; top: 7px; left: -14px; }
+article.yue .admonition:after { width: 14px; height: 14px; top: 12px; left: -9px; }
+
 
 /* Framework diagram on the front page */
 .grit-flow { margin: 1.75rem 0 2rem; font-family: var(--sy-f-text); }
