@@ -1,5 +1,31 @@
 # GRIT Framework
 
+:::{admonition} The GRIT Framework is developed and maintained by
+:class: note grit-owner
+
+```{image} _static/grit/grit-logo-light.png
+:class: light-only grit-logo
+:alt: GRIT Engineering
+:target: https://grit.hr
+:width: 320px
+```
+
+```{image} _static/grit/grit-logo-dark.png
+:class: dark-only grit-logo
+:alt: GRIT Engineering
+:target: https://grit.hr
+:width: 320px
+```
+
+**GRIT Engineering**, Osijek, Croatia
+
+Prof. **Marin Grubišić**, MEng, PhD
+
+E: [marin.grubisic@grit.hr](mailto:marin.grubisic@grit.hr)\
+W: [maringrubisic.com](https://maringrubisic.com)\
+L: [linkedin.com/in/mgrubisic](https://www.linkedin.com/in/mgrubisic/)
+:::
+
 **A Python framework for the analysis of structures under multiple natural hazards, one after another or together.**
 
 Structures rarely face one hazard in isolation. An earthquake is followed by aftershocks or fire. A flood removes the soil around a foundation that later has to resist wind. Corrosion reduces the capacity on which an earlier assessment relied. The GRIT Framework is being developed to analyse such cases as a sequence, in which **the damage from one event is the starting point of the next**.
@@ -97,12 +123,6 @@ These rules guide the development. Current progress is shown in the [roadmap](ro
 **Hazards and solvers are independent.** A hazard module describes forces, motion, temperature or changes of support. It does not contain solver commands.
 
 **Results can be traced.** A result is kept together with its inputs, software versions and random seeds. A Eurocode function names the clause it implements.
-
-## Contact
-
-Prof. **Marin Grubišić**, MEng, PhD\
-GRIT Engineering, Osijek, Croatia\
-[marin.grubisic@grit.hr](mailto:marin.grubisic@grit.hr) · [maringrubisic.com](https://maringrubisic.com)
 
 ```{toctree}
 :hidden:
