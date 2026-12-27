@@ -8,7 +8,7 @@ Treats any GRIT analysis as a function with uncertain inputs. Independent of the
 |---|---|
 | Package | `grit-uq` |
 | Import | `grit.uq` |
-| Status | Planned |
+| Status | In development |
 | Uses | GRIT Core |
 
 ## Scope

@@ -127,6 +127,7 @@ These rules guide the development. Current progress is shown in the [roadmap](ro
 ```{toctree}
 :hidden:
 
+Home <self>
 architecture
 modules/index
 roadmap

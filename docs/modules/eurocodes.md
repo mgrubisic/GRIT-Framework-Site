@@ -8,7 +8,7 @@ Implements selected Eurocode rules for both generations with one interface, so t
 |---|---|
 | Package | `grit-eurocodes` |
 | Import | `grit.eurocodes` |
-| Status | Planned |
+| Status | In development |
 | Uses | GRIT Core |
 
 ## Scope

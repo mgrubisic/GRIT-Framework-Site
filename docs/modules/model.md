@@ -8,7 +8,7 @@ Describes a structure once, in engineering terms, so that the same model can be 
 |---|---|
 | Package | `grit-model` |
 | Import | `grit.model` |
-| Status | In design |
+| Status | In development |
 | Uses | GRIT Core |
 
 ## Scope

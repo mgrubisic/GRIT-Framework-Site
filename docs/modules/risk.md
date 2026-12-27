@@ -8,7 +8,7 @@ Turns engineering response into consequences: damage states, fragility, loss, ri
 |---|---|
 | Package | `grit-risk` |
 | Import | `grit.risk` |
-| Status | Planned |
+| Status | In development |
 | Uses | GRIT Core |
 
 ## Scope

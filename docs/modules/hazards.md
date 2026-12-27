@@ -8,7 +8,7 @@ One package with one subpackage per hazard. Each converts an intensity and site 
 |---|---|
 | Package | `grit-hazards` |
 | Import | `grit.hazards` |
-| Status | In design |
+| Status | In development |
 | Uses | GRIT Core, GRIT Data |
 
 ## Scope

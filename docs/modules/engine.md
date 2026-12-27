@@ -8,7 +8,7 @@ Translates a GRIT model, state and set of actions into solver commands, controls
 |---|---|
 | Package | `grit-engine` |
 | Import | `grit.engine` |
-| Status | In design |
+| Status | In development |
 | Uses | GRIT Core, GRIT Model |
 
 ## Scope

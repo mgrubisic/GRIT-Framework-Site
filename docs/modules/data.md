@@ -8,7 +8,7 @@ Gives every other package clean, documented input data and stores results so tha
 |---|---|
 | Package | `grit-data` |
 | Import | `grit.data` |
-| Status | In design |
+| Status | In development |
 | Uses | GRIT Core |
 
 ## Scope
