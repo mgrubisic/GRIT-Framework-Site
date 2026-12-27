@@ -1,0 +1,24 @@
+/* Same typography as opensees.grit.hr */
+:root {
+  --sy-f-heading: "Inter", var(--sy-f-sys), sans-serif;
+  --sy-f-text: "Inter", var(--sy-f-sys), sans-serif;
+  --sy-f-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+html.dark .sy-head img { filter: invert(1); }
+article.yue img.grit-logo { max-width: 100%; height: auto; }
+
+/* Framework diagram on the front page */
+.grit-flow { margin: 1.75rem 0 2rem; font-family: var(--sy-f-text); }
+.grit-flow svg { display: block; width: 100%; height: auto; }
+.grit-flow .box { fill: var(--sy-c-surface); stroke: var(--sy-c-border); }
+.grit-flow .key { fill: var(--indigo-3, #e6ebff); stroke: var(--indigo-9, #3e63dd); }
+.grit-flow text { fill: var(--sy-c-heading); font-size: 15px; font-weight: 600; text-anchor: middle; }
+.grit-flow .sub { fill: var(--sy-c-light); font-size: 12.5px; font-weight: 400; }
+.grit-flow .line { stroke: var(--sy-c-light); stroke-width: 1.5; fill: none; }
+.grit-flow .back { stroke: var(--indigo-9, #3e63dd); stroke-width: 2; fill: none; }
+.grit-flow .backtext { fill: var(--indigo-11, #3a5bc7); font-size: 13.5px; }
+.grit-flow .tall { display: none; }
+@media (max-width: 640px) {
+  .grit-flow .wide { display: none; }
+  .grit-flow .tall { display: block; max-width: 340px; margin: 0 auto; }
+}
