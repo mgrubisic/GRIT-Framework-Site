@@ -5,11 +5,15 @@ Development follows complete examples and not a list of features. A phase is fin
 | Phase | Focus | Finished when | Status |
 |---|---|---|---|
 | 0 | Structure of the framework, shared objects | Interfaces are tested | Finished |
-| 1 | Earthquake sequences | One reinforced concrete frame is analysed through a mainshock and aftershock, and the methods for carrying damage are compared | In progress |
+| 1 | Earthquake sequences | One reinforced concrete frame is analysed through a mainshock and aftershock, the methods for carrying damage are compared, and the frame model is verified against an independent reference | In progress |
 | 2 | Uncertainty, fragility and Eurocodes | Fragility curves that depend on earlier damage, with quantified uncertainty | Planned |
-| 3 | Wind, snow and ageing | One concurrent and one cumulative scenario are verified | Planned |
+| 3 | Wind, snow, climatic temperature and ageing | One concurrent and one cumulative scenario are verified | Planned |
 | 4 | Water and ground | A flood and scour scenario is verified | Planned |
 | 5 | Fire | A fire after earthquake scenario is verified | Planned |
+
+Accidental impact and regional studies belong to the scope but are not scheduled yet.
+
+*Last updated: 27 December 2026.*
 
 ## Verification
 

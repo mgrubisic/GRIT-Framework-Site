@@ -20,6 +20,8 @@ After step 4 the new state returns to step 2 and the next event begins.
 | Triggered | One hazard causes another | Earthquake and fire, earthquake and liquefaction, flood and scour |
 | Cumulative | Damage builds up over time | Mainshock and aftershocks, corrosion and earthquake |
 
+The categories can overlap. Aftershocks, for example, are triggered by the mainshock and also add to its damage.
+
 ## Carrying damage between events
 
 | Method | How it works | Typical use |
@@ -54,4 +56,4 @@ The method is stored with the result. If any step of a sequence was approximate,
 | [GRIT Risk](modules/risk.md) | GRIT Core |
 | [GRIT Eurocodes](modules/eurocodes.md) | GRIT Core |
 
-All values exchanged between packages are in SI units.
+All values exchanged between packages are in SI units: N, m, kg, s, K and Pa.

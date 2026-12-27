@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: "GRIT Framework: a Python framework for the analysis of structures under multiple natural hazards, with damage carried from one event to the next."
+---
+
 # GRIT Framework
 
 **A Python framework for the analysis of structures under multiple natural hazards, one after another or together.**
@@ -86,15 +92,17 @@ First and second generation, side by side.
 
 ::::
 
-## Principles
+## Design principles
+
+These rules guide the development. Current progress is shown in the [roadmap](roadmap.md).
 
 **One structure, every hazard.** A structure is described once and used for all hazards.
 
-**State is never lost silently.** Every analysis receives the current state of the structure and returns a new one, with a record of how accurately it was transferred.
+**State is never lost silently.** An analysis receives the current state of the structure and returns a new one, with a record of how accurately it was transferred.
 
 **Hazards and solvers are independent.** A hazard module describes forces, motion, temperature or changes of support. It does not contain solver commands.
 
-**Results can be traced.** Every result stores its inputs, software versions and random seeds. Every Eurocode function names its clause.
+**Results can be traced.** A result is kept together with its inputs, software versions and random seeds. A Eurocode function names the clause it implements.
 
 ## Contact
 
