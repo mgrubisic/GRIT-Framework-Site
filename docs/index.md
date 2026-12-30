@@ -25,7 +25,7 @@ E: [marin.grubisic@grit.hr](mailto:marin.grubisic@grit.hr)\
 W: [maringrubisic.com](https://maringrubisic.com)\
 L: [linkedin.com/in/mgrubisic](https://www.linkedin.com/in/mgrubisic/)
 
-Latest updates: **December 27, 2026.**
+Latest updates: **December 30, 2026.**
 :::
 
 **A Python framework for the analysis of structures under multiple natural hazards, one after another or together.**
